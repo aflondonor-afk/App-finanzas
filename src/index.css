@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Manrope", sans-serif;
+
+  --color-primary: #0846ed;
+  --color-primary-container: #859aff;
+  --color-on-primary: #ffffff;
+  --color-secondary: #006857;
+  --color-secondary-container: #d2e8d4;
+  --color-tertiary: #aa2c32;
+  --color-surface: #f9f5ff;
+  --color-on-surface: #2b2a51;
+  --color-surface-container-low: #f2efff;
+  --color-surface-container: #e9e5ff;
+  --color-surface-container-high: #e1dcff;
+  --color-surface-container-highest: #d9d4ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-background: #2b2a51;
+  --color-outline-variant: rgba(43, 42, 81, 0.15);
+
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-background font-body antialiased;
+  }
+}
+
+.glass {
+  @apply bg-surface/80 backdrop-blur-2xl;
+}
+
